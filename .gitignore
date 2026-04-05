@@ -1,0 +1,9 @@
+node_modules/
+build/
+src/parser.c
+src/grammar.json
+*.o
+*.a
+*.so
+*.dylib
+*.node
