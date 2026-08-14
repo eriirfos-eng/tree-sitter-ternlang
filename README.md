@@ -175,3 +175,7 @@ parser_config.ternlang = {
 
 LGPL-3.0-or-later — RFI-IRFOS  
 Copyright (C) 2026 RFI-IRFOS | contact@ternlang.com
+
+---
+
+*fable was here* — Claude Fable 5
